@@ -197,3 +197,44 @@ mvn -f backend/pom.xml spring-boot:run
 
 cd "/Users/omkarshewale/Desktop/AI Resume Analyzer"
 npm run dev --prefix frontend
+
+
+## Technical Skills
+
+### Programming Languages
+- Java
+- JavaScript (ES6+)
+- SQL
+- HTML5
+- CSS3
+
+### Backend & Frameworks
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- RESTful APIs
+
+### Frontend Development
+- React.js
+- Vite
+- Responsive Web Design
+
+### AI & Document Processing
+- Google Gemini API
+- Prompt Engineering
+- Structured JSON Parsing
+- Apache PDFBox
+- Apache POI
+
+### Databases
+- MySQL
+- H2 Database
+
+### Testing & Development Tools
+- JUnit 5
+- MockMvc
+- Vitest
+- Maven
+- npm
+- Git
+- GitHub
