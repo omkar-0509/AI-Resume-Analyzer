@@ -180,3 +180,20 @@ Add screenshots to `docs/screenshots/` before or after pushing to GitHub:
 | **Analyze Workspace** | `docs/screenshots/analyze-workspace.png` | Resume upload dropzone, job description form, and live MySQL / Gemini status pills |
 | **Analysis Report** | `docs/screenshots/analysis-report.png` | Match & ATS score gauges, section breakdown bars, keyword gap pills, and recommendations |
 | **Saved History & Stats** | `docs/screenshots/saved-history.png` | Aggregate dashboard stats, common missing keywords, and searchable MySQL history |
+
+
+1. Start MySQL
+
+Make sure MySQL Server is running.
+
+2. Start Backend (Terminal 1)
+
+cd "/Users/omkarshewale/Desktop/AI Resume Analyzer"
+read -s "DB_PASSWORD?Enter MySQL root password: " && echo
+export DB_PASSWORD
+mvn -f backend/pom.xml spring-boot:run
+
+3. Start Frontend (Terminal 2)
+
+cd "/Users/omkarshewale/Desktop/AI Resume Analyzer"
+npm run dev --prefix frontend
